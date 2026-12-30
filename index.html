@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تطبيق ألحان عيد الميلاد المجيد القبطي الأرثوذكسي — جميع ألحان برمون وعشية وتسبحة وباكر وقداس عيد الميلاد المجيد بالقبطي والعربي" />
+  <title>ألحان عيد الميلاد المجيد | Coptic Nativity Hymns</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&family=Noto+Sans+Coptic&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+  <!-- Top Liturgical Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <button type="button" id="brand-home-btn" class="brand" aria-label="العودة إلى قائمة الألحان الرئيسية">
+        <img src="logo.jpg" alt="شعار مدرسة القديس أثناسيوس الرسولي للشمامسة" class="brand-logo" width="48" height="48" />
+        <span class="brand-text">
+          <span class="brand-title">ألحان عيد الميلاد المجيد</span>
+          <span class="brand-sub">Coptic Nativity Hymns · برمون · عشية · تسبحة · باكر · قداس</span>
+        </span>
+      </button>
+
+      <div class="header-actions" role="toolbar" aria-label="أدوات العرض">
+        <button type="button" id="favorites-toggle" class="icon-btn" aria-pressed="false" aria-label="عرض الألحان المفضلة" title="المفضلة">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+          <span class="btn-label">المفضلة</span>
+          <span id="fav-count" class="badge-count" hidden>0</span>
+        </button>
+
+        <div class="font-controls" aria-label="حجم الخط">
+          <button type="button" id="font-dec" class="icon-btn compact" aria-label="تصغير الخط" title="تصغير الخط">A−</button>
+          <button type="button" id="font-inc" class="icon-btn compact" aria-label="تكبير الخط" title="تكبير الخط">A+</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="تبديل الوضع الليلي" title="الوضع الليلي / النهاري">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <span class="btn-label" id="theme-label">ليلي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Directory / Home View -->
+    <section id="directory-view" aria-label="فهرس الألحان">
+      <!-- Illuminated Hero Banner -->
+      <div class="hero-card">
+        <div class="hero-ornament" aria-hidden="true">✦ ☩ ✦</div>
+        <h1 class="hero-title">طقس وألحان عيد الميلاد المجيد</h1>
+        <p class="hero-coptic" lang="cop" dir="ltr">
+          Ⲁⲗ ⲁⲗ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ Ϯⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ̀ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ . ⲁⲗ ⲁⲗ .
+        </p>
+        <p class="hero-arabic">
+          الليلويا الليلويا . يسوع المسيح ابن الله ولدته العذراء في بيت لحم اليهودية كالأصوات النبوية الليلويا الليلويا .
+        </p>
+        <p class="hero-source">
+          مدرسة القديس أثناسيوس الرسولي للشمامسة — كنيسة السيدة العذراء مريم والبابا أثناسيوس الرسولي، مدينة نصر (يناير ٢٠٢٥)
+        </p>
+      </div>
+
+      <!-- Search & Quick Filter Bar -->
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="ابحث باسم اللحن أو بكلمة قبطية أو عربية..."
+            aria-label="ابحث في الألحان"
+            autocomplete="off"
+          />
+          <button type="button" id="search-clear" class="search-clear" aria-label="مسح البحث" hidden>✕</button>
+        </div>
+
+        <nav class="category-tabs" id="category-tabs" aria-label="أقسام الألحان"></nav>
+      </div>
+
+      <!-- Results Count -->
+      <div class="results-meta">
+        <span id="results-count"></span>
+        <span class="meta-hint">اضغط على أي زر لفتح اللحن كاملاً بالقبطي والعربي</span>
+      </div>
+
+      <!-- Hymn Buttons Grid -->
+      <div id="hymn-grid" class="hymn-grid" role="region" aria-label="أزرار الألحان"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">☩</div>
+        <p id="empty-message">لا توجد ألحان مطابقة لبحثك.</p>
+        <button type="button" id="reset-filters-btn" class="primary-btn">إظهار جميع الألحان</button>
+      </div>
+    </section>
+
+    <!-- Single Hymn Reader View -->
+    <section id="reader-view" class="reader-view" hidden aria-label="عرض اللحن">
+      <div class="reader-toolbar">
+        <button type="button" id="back-btn" class="back-btn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+          <span>كل الألحان</span>
+        </button>
+
+        <div class="lang-toggles" role="group" aria-label="إظهار اللغات">
+          <button type="button" class="toggle-chip" data-col="coptic" aria-pressed="true">القبطي</button>
+          <button type="button" class="toggle-chip" data-col="copticAr" aria-pressed="true">المعرّب</button>
+          <button type="button" class="toggle-chip" data-col="arabic" aria-pressed="true">العربي</button>
+        </div>
+
+        <div class="reader-actions">
+          <button type="button" id="reader-fav-btn" class="icon-btn" aria-pressed="false" aria-label="إضافة إلى المفضلة" title="حفظ في المفضلة">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </button>
+          <button type="button" id="copy-hymn-btn" class="icon-btn" aria-label="نسخ نص اللحن" title="نسخ اللحن">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span class="btn-label" id="copy-label">نسخ</span>
+          </button>
+          <button type="button" id="focus-mode-btn" class="icon-btn" aria-pressed="false" aria-label="وضع القراءة الموسع" title="ملء الشاشة للقراءة">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <article id="hymn-article" class="hymn-article">
+        <!-- Populated dynamically -->
+      </article>
+
+      <nav class="reader-nav" aria-label="التنقل بين الألحان">
+        <button type="button" id="prev-hymn-btn" class="nav-hymn-btn">
+          <span class="nav-dir">اللحن السابق ←</span>
+          <span id="prev-hymn-title" class="nav-title"></span>
+        </button>
+        <button type="button" id="next-hymn-btn" class="nav-hymn-btn next">
+          <span class="nav-dir">→ اللحن التالي</span>
+          <span id="next-hymn-title" class="nav-title"></span>
+        </button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>☩ إن ابن الله صار إنساناً لكي يصير بنو البشر أبناء الله — القديس أثناسيوس الرسولي ☩</p>
+    <p class="footer-sub">جميع الألحان مأخوذة بالكامل من كتاب طقس وألحان برمون وعشية وتسبحة وقداس عيد الميلاد المجيد (يناير ٢٠٢٥)</p>
+  </footer>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="hymns-part1.js"></script>
+  <script src="hymns-part2.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
